@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معامل بلازما — اختار تحاليلك وابعت الطلب على واتساب</title>
+  <meta name="description" content="معامل بلازما — اختار التحاليل اللي محتاجها، حدّد الاستلام في المعمل أو سحب من البيت، واختار طريقة الدفع. الطلب بيتم على واتساب المعمل." />
+  <meta name="theme-color" content="#0d2444" />
+
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ======================= الهيدر ======================= -->
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top">
+        <img class="brand__mark" id="brandLogo" src="assets/logo.png" alt="شعار معامل بلازما" width="44" height="44" />
+        <span class="brand__text">
+          <strong id="labName">معامل بلازما</strong>
+          <small id="labTagline">تحاليل معملية · إمبابة، الجيزة</small>
+        </span>
+      </a>
+
+      <a class="topbar__phone" id="phoneLink" href="#" target="_blank" rel="noopener" title="كلمنا على واتساب">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.5 11.7a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.7Z" />
+          <path d="M8.8 8.6c.3-.6.6-.6.9-.6h.5c.2 0 .4 0 .6.5l.7 1.6c.1.2 0 .4-.1.5l-.5.6c-.1.1-.2.3-.1.5.4.7 1.2 1.5 1.9 1.9.2.1.4.1.5-.1l.6-.6c.1-.2.3-.2.5-.1l1.6.7c.2.1.3.2.3.4v.5c0 .6-.6 1.2-1.2 1.3-.6.1-1.3 0-2.4-.5a9.6 9.6 0 0 1-3.9-3.7c-.4-.9-.4-1.6-.3-2.1Z" />
+        </svg>
+        <span class="num" id="labPhone" dir="ltr">01132082205</span>
+      </a>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- ======================= الهيرو ======================= -->
+    <section class="hero" id="top">
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+            في المعمل أو سحب من البيت · سحب البيت مجانًا
+          </span>
+
+          <h1>اختار تحاليلك بنفسك<br /><span class="hero__accent">وابعت الطلب على واتساب</span></h1>
+
+          <p class="hero__lead">
+            اكتب اسم التحليل، علّم على اللي محتاجه، اختار الاستلام في المعمل أو سحب من البيت،
+            واختار طريقة الدفع. بعدها بتفتح محادثة واتساب المعمل، والمعمل بيرد عليك بالسعر ويأكد الطلب.
+          </p>
+
+          <p class="hero__meta">
+            <span class="hero__meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" />
+                <circle cx="12" cy="10" r="2.6" />
+              </svg>
+              <span id="heroAddress">—</span>
+            </span>
+            <span class="hero__meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7.5V12l3 1.8" />
+              </svg>
+              <span id="heroHours">—</span>
+            </span>
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" id="heroCta" href="#tests">
+              اختار تحاليلك
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#checkout">إزاي بيوصل الطلب؟</a>
+          </div>
+
+          <ul class="hero__facts">
+            <li><strong id="totalCountBadge">—</strong><span>بند على الصفحة</span></li>
+            <li><strong id="testCountBadge">—</strong><span>تحليل وباقة</span></li>
+            <li><strong>مجانًا</strong><span>سحب من البيت</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__art">
+          <img class="hero__emblem" id="heroLogo" src="assets/logo.png" alt="شعار معامل بلازما" />
+          <div class="hero__chips">
+            <span class="hero__chip hero__chip--1">الطلب على واتساب</span>
+            <span class="hero__chip hero__chip--2">إنستا باي / محافظ / كاش</span>
+            <span class="hero__chip hero__chip--3">بحث وفلترة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= سكشن التحاليل ======================= -->
+    <section class="section" id="tests">
+      <div class="wrap">
+        <header class="section__head">
+          <h2>اختار التحاليل المطلوبة</h2>
+          <p>ابحث بالاسم العربي أو الإنجليزي، أو اختار من التصنيفات، وعلّم على كل تحليل محتاجه — تقدر تختار أكتر من واحد.</p>
+        </header>
+
+        <div class="searchbar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.6-3.6" />
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="ابحث باسم التحليل… مثال: سكر، CBC، فيتامين د"
+            aria-label="بحث في التحاليل"
+            autocomplete="off"
+          />
+          <button type="button" class="searchbar__clear" id="searchClear" aria-label="مسح البحث" hidden>×</button>
+        </div>
+
+        <div class="chips" id="categoryChips" aria-label="تصنيفات التحاليل"></div>
+
+        <div class="tests__meta">
+          <span id="resultCount">كل التحاليل</span>
+          <span class="note">التحاليل الفردية ملهاش سعر على الصفحة — المعمل بيرد بسعرها على واتساب.</span>
+        </div>
+
+        <div class="tests__grid" id="testsGrid"></div>
+
+        <p class="empty" id="emptyState" hidden>
+          مفيش تحليل بالاسم ده. جرّب كلمة تانية، أو ابعت لنا اسم التحليل على الواتساب وإحنا نضيفه.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================= سكشن الاستلام والدفع ======================= -->
+    <section class="section section--tint" id="checkout">
+      <div class="wrap">
+        <header class="section__head">
+          <h2>بياناتك وطريقة سحب العينة والدفع</h2>
+          <p>املأ بياناتك، اختار الاستلام في المعمل أو سحب من البيت، واختار طريقة الدفع. الطلب بيتكمل في محادثة واتساب المعمل.</p>
+        </header>
+
+        <form id="orderForm" class="checkout" novalidate>
+          <div class="checkout__main">
+            <fieldset class="card" id="step-patient">
+              <legend><span class="step">١</span> بياناتك</legend>
+
+              <div class="field">
+                <label for="patientName">الاسم <span class="req">*</span></label>
+                <input id="patientName" name="patient_name" type="text" autocomplete="name" placeholder="اسمك بالكامل" required />
+                <span class="field__error" data-error-for="patientName"></span>
+              </div>
+
+              <div class="field">
+                <label for="patientPhone">رقم الموبايل <span class="req">*</span></label>
+                <input id="patientPhone" name="patient_phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" required />
+                <span class="field__error" data-error-for="patientPhone"></span>
+              </div>
+
+              <!-- سن المريض: مطلوب، وبيدخل في نص الطلب المنسوخ. مفيش حفظ ولا إرسال من الصفحة. -->
+              <div class="field field--age">
+                <label for="patientAge">سن المريض <span class="req">*</span></label>
+                <input id="patientAge" type="number" inputmode="numeric" min="0" max="120" step="1" placeholder="مثال: 35" autocomplete="off" />
+                <span class="field__error" data-error-for="patientAge"></span>
+              </div>
+
+              <div class="field" id="addressField" hidden>
+                <label for="patientAddress">عنوان السحب من البيت <span class="req">*</span></label>
+                <input id="patientAddress" name="patient_address" type="text" autocomplete="street-address" placeholder="المدينة، الشارع، رقم العمارة" />
+                <span class="field__error" data-error-for="patientAddress"></span>
+              </div>
+
+              <div class="field">
+                <label for="notes">ملاحظات</label>
+                <textarea id="notes" name="notes" rows="2" placeholder="وقت مناسب للسحب، أو أي حاجة تحب تقولها"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="card" id="step-collection">
+              <legend><span class="step">٢</span> طريقة سحب العينة</legend>
+              <div class="pick" id="collectionOptions"></div>
+              <span class="field__error" data-error-for="collection_method"></span>
+              <p class="hint" id="collectionHint">سحب العينة من البيت مجاني، ومفيش أي رسوم زيادة على الزيارة.</p>
+            </fieldset>
+
+            <fieldset class="card" id="step-nursing">
+              <legend><span class="step">٣</span> خدمة التمريض المنزلي</legend>
+              <p class="hint hint--small" id="nursingHint">
+                الخدمات دي من قائمة المعمل. مفيش أسعار تمريض على الصفحة، والمعمل يرد بالسعر على واتساب.
+                اختيار المستلزمات بيظهر للخدمات اللي المعمل حددها، ومش بيغيّر السعر.
+              </p>
+              <div class="nursing" id="nursingOptions"></div>
+            </fieldset>
+
+            <fieldset class="card" id="step-delivery">
+              <legend><span class="step">٤</span> استلام النتيجة</legend>
+              <div class="pick" id="deliveryOptions"></div>
+              <p class="hint" id="deliveryHint">ده تفضيل على الصفحة بس. النتائج الحقيقية مش بتوصل من هنا، والمعمل هو اللي بيبعت النتيجة.</p>
+            </fieldset>
+
+            <fieldset class="card" id="step-payment">
+              <legend><span class="step">٥</span> طريقة الدفع</legend>
+              <div class="pick" id="payOptions"></div>
+              <span class="field__error" data-error-for="payment_method"></span>
+              <p class="hint" id="paymentHint">—</p>
+            </fieldset>
+          </div>
+
+          <aside class="checkout__side">
+            <div class="card summary">
+              <h3>ملخص الطلب</h3>
+              <ul class="summary__list" id="summaryList">
+                <li class="summary__empty">لسه مختارتش أي تحليل.</li>
+              </ul>
+
+              <div class="summary__row">
+                <span>سحب العينة</span>
+                <strong id="summaryCollection">—</strong>
+              </div>
+              <div class="summary__row">
+                <span>استلام النتيجة</span>
+                <strong id="summaryDelivery">—</strong>
+              </div>
+              <div class="summary__row" id="summaryNursingRow" hidden>
+                <span>خدمة التمريض</span>
+                <strong id="summaryNursing">—</strong>
+              </div>
+              <div class="summary__row">
+                <span>طريقة الدفع</span>
+                <strong id="summaryPayment">—</strong>
+              </div>
+
+              <p class="summary__note" id="summaryNote">
+                السعر مش ظاهر على الصفحة. المعمل هيرد عليك على واتساب بالسعر النهائي قبل ما تدفع.
+                سحب العينة من البيت مجانًا.
+              </p>
+
+              <div class="summary__actions">
+                <button class="btn btn--primary btn--block" id="submitBtn" type="submit">
+                  <span class="btn__label">افتح واتساب المعمل</span>
+                </button>
+                <button class="btn btn--ghost btn--block" id="copyOrderBtn" type="button">
+                  انسخ الطلب
+                </button>
+              </div>
+
+              <p class="status" id="status" role="status" aria-live="polite"></p>
+
+              <p class="hint hint--small">
+                الزرار بيفتح محادثة واتساب المعمل على <span class="num" dir="ltr">01132082205</span> من غير أي بيانات.
+                انت اللي بتكتب طلبك في المحادثة.
+              </p>
+            </div>
+
+            <div class="card wa-preview">
+              <h3>معاينة رسالة واتساب</h3>
+              <p class="wa-preview__lead">ده شكل الرسالة اللي هتبعتها للمعمل بعد ما تختار.</p>
+              <div class="wa-preview__bubble" id="waPreviewBubble" dir="rtl"></div>
+              <p class="hint hint--small">
+                الصفحة مش بتبعت حاجة لوحدها. انت اللي بتنسخ النص وتبعته من واتساب.
+              </p>
+            </div>
+          </aside>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= الفوتر ======================= -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="" width="40" height="40" class="footer__mark" aria-hidden="true" />
+        <div>
+          <strong id="footerLabName">معامل بلازما</strong>
+          <p id="footerAddress">—</p>
+          <p class="footer__hours" id="footerHours">—</p>
+        </div>
+      </div>
+      <div class="footer__links">
+        <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 11.7a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.7Z" />
+          </svg>
+          واتساب <span class="num" id="footerWhatsappNum" dir="ltr">01132082205</span>
+        </a>
+      </div>
+    </div>
+    <p class="footer__note">الصفحة مابتجمعش بيانات ومفيش فيها قاعدة بيانات. الطلب والتأكيد على واتساب المعمل.</p>
+  </footer>
+
+  <!-- ======================= شريط السلة السفلي ======================= -->
+  <div class="cartbar" id="cartBar" hidden>
+    <div class="wrap cartbar__inner">
+      <div class="cartbar__info">
+        <strong id="cartCount">0</strong> <span id="cartLabel">تحليل مختار</span>
+      </div>
+      <a class="btn btn--gold" href="#checkout">كمّل الطلب</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
